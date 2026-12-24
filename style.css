@@ -41,9 +41,9 @@ body {
 
 /* Crisp softly-rounded square portrait inside the ice-slate band */
 .avatar {
-  width: 100px;
-  height: 100px;
-  border-radius: 14px;
+width: 150px;
+height: 150px;
+border-radius: 50%;
   object-fit: cover;
   object-position: center top;
   background: #DCE6F0; /* soft blue-grey tint, visible until photo.jpg is added */
